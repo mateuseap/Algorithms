@@ -3,6 +3,18 @@ Algorithms, Data Structures and resolution of programming questions.
 
 ### :clipboard: Algorithms:
 <details>
+  <summary>2-opt</summary>
+
+  - [C++](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/twoOpt.cpp)
+</details>
+
+<details>
+  <summary>Beam Search</summary>
+
+  - [C++](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/beamSearch.cpp)
+</details>
+
+<details>
   <summary>Binary Search</summary>
 
   - [C](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/binarySearch.c)
@@ -20,6 +32,12 @@ Algorithms, Data Structures and resolution of programming questions.
   <summary>Dijkstra</summary>
 
   - [C++](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/dijkstra.cpp)
+</details>
+
+<details>
+  <summary>Held-Karp</summary>
+
+  - [C++](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/heldKarp.cpp)
 </details>
 
 <details>
@@ -46,6 +64,12 @@ Algorithms, Data Structures and resolution of programming questions.
 
   - [C](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/selectionSort.c)
   - [Ruby](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/selection_sort.rb)
+</details>
+
+<details>
+  <summary>Simulated Annealing</summary>
+
+  - [C++](https://github.com/mateuseap/Algorithms/blob/master/Algorithms/simulatedAnnealing.cpp)
 </details>
 
 ### 🗃️ Data Structures:
@@ -110,6 +134,7 @@ Algorithms, Data Structures and resolution of programming questions.
 - [Codeforces 1791A - Codeforces Checking](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/Codeforces%201791A%20-%20Codeforces%20Checking.cpp)
 - [Codeforces 1791B - Following Directions](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/Codeforces%201791B%20-%20Following%20Directions.cpp)
 - [Codeforces 1791C - Prepend and Append](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/Codeforces%201791C%20-%20Prepend%20and%20Append.cpp)
+- [Codeforces 2291A - Multi-Agent Collaboration Routing](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/Codeforces%202291A%20-%20Multi-Agent%20Collaboration%20Routing.cpp)
 - [LeetCode 58 - Length of Last Word](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/LeetCode%2058%20-%20Length%20of%20Last%20Word.cpp)
 - [LeetCode 605 - Can Place Flowers](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/LeetCode%20605%20-%20Can%20Place%20Flowers.cpp)
 - [LeetCode 1672 - Richest Customer Wealth](https://github.com/mateuseap/Algorithms/blob/master/Problems%20Solved/LeetCode%201672%20-%20Richest%20Customer%20Wealth.cpp)
